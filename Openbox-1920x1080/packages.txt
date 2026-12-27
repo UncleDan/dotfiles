@@ -9,6 +9,7 @@ mate-polkit
 network-manager-gnome
 openbox
 pavucontrol
+pcmanfm
 pulseaudio-utils
 python3
 python3-xdg

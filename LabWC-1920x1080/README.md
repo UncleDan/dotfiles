@@ -41,9 +41,11 @@ entrambe, e la scelta tra Wayland e Xorg si fa a ogni accesso.
 | Barra | waybar |
 | Ricerca app | tofi |
 | Terminale | foot |
+| File | PCManFM |
 | Notifiche | mako |
 | Luce notturna | gammastep |
 
+Altre app adatte a PC vecchi sono in [MX-Smoothhound-app.md](../MX-Smoothhound-app.md).
 
 L'elenco completo è in [packages.txt](packages.txt): sono tutti pacchetti di Debian 13.
 Il font è [Iosevka](https://github.com/be5invis/Iosevka) 34.10.0 (Iosevka Term nel

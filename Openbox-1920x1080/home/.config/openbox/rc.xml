@@ -62,7 +62,7 @@
     <keybind key="A-F1"><action name="ShowMenu"><menu>root-menu</menu><position><x>0</x><y>-36</y><monitor>primary</monitor></position></action></keybind>
     <keybind key="W-Return"><action name="Execute"><command>xterm</command></action></keybind>
     <keybind key="W-space"><action name="Execute"><command>~/.config/openbox/scripts/launcher.sh</command></action></keybind>
-    <keybind key="W-e"><action name="Execute"><command>xdg-open ~</command></action></keybind>
+    <keybind key="W-e"><action name="Execute"><command>pcmanfm</command></action></keybind>
     <keybind key="W-S-e"><action name="Execute"><command>~/.config/openbox/scripts/power.sh</command></action></keybind>
     <keybind key="W-C-r"><action name="Reconfigure"/></keybind>
 

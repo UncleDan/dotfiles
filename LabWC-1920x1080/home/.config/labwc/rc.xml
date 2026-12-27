@@ -117,7 +117,7 @@
     <keybind key="A-F1"><action name="ShowMenu" menu="root-menu"><position><x>8</x><y>100%</y></position></action></keybind>
     <keybind key="W-Return"><action name="Execute" command="foot"/></keybind>
     <keybind key="W-Space"><action name="Execute" command="tofi-drun"/></keybind>
-    <keybind key="W-e"><action name="Execute" command="xdg-open ~"/></keybind>
+    <keybind key="W-e"><action name="Execute" command="pcmanfm"/></keybind>
     <keybind key="W-S-e"><action name="Execute" command="~/.config/labwc/scripts/power.sh"/></keybind>
     <keybind key="W-C-r"><action name="Reconfigure"/></keybind>
 

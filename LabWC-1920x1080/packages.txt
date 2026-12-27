@@ -13,6 +13,7 @@ mako-notifier
 mate-polkit
 network-manager-gnome
 pavucontrol
+pcmanfm
 pulseaudio-utils
 python3
 qt6-wayland

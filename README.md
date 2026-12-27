@@ -8,6 +8,8 @@ Here's all my dotfiles. A README with some general instructions is included in e
 ## MX Smoothhound - Openbox 1920x1080 (Xorg)
 [Go to files](Openbox-1920x1080)
 
+[Suggested apps for MX Smoothhound (Italian)](MX-Smoothhound-app.md)
+
 ## LabWC -  Desktop Q4 2026
 [Go to files](LabWC-Desktop-Q4-2026)
 
