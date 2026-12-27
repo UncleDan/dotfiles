@@ -2,10 +2,10 @@
 
 Here's all my dotfiles. A README with some general instructions is included in every directories. Have fun with Linux!
 
-## LX Smoothhound - LabWC 1920x1080 (Wayland)
+## MX Smoothhound - LabWC 1920x1080 (Wayland)
 [Go to files](LabWC-1920x1080)
 
-## LX Smoothhound - Openbox 1920x1080 (Xorg)
+## MX Smoothhound - Openbox 1920x1080 (Xorg)
 [Go to files](Openbox-1920x1080)
 
 ## LabWC -  Desktop Q4 2026

@@ -1,6 +1,6 @@
-# LX Smoothhound – LabWC 1920x1080
+# MX Smoothhound – LabWC 1920x1080
 
-Sessione **Wayland** per LX Smoothhound, basata su MX Linux 25 / Debian 13. La
+Sessione **Wayland** per MX Smoothhound, basata su MX Linux 25 / Debian 13. La
 gemella per Xorg è [Openbox-1920x1080](../Openbox-1920x1080).
 
 Derivata da [LabWC-1920x1200](../LabWC-1920x1200) di Riccardo Palombo (licenza MIT).
@@ -21,7 +21,7 @@ sh install.sh
 Poi esci e scegli **labwc** nella schermata di accesso. I file già presenti e
 diversi vengono salvati come `NOME.bak-DATA`.
 
-### Per la ISO di LX Smoothhound
+### Per la ISO di MX Smoothhound
 
 Copia la configurazione in `/etc/skel`, i temi in `/usr/share/icons` e il font in
 `/usr/local/share/fonts`, così vale per tutti i nuovi utenti:

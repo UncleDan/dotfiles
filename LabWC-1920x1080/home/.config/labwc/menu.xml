@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- "Applicazioni" viene riletto dai file .desktop a ogni apertura -->
 <openbox_menu>
-  <menu id="root-menu" label="LX Smoothhound">
+  <menu id="root-menu" label="MX Smoothhound">
     <menu id="apps" label="Applicazioni" execute="python3 ~/.config/labwc/scripts/appmenu.py --terminal foot"/>
     <separator/>
     <item label="Terminale"><action name="Execute"><command>foot</command></action></item>

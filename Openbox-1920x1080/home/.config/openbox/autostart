@@ -1,8 +1,8 @@
-# LX Smoothhound - programmi avviati con la sessione Openbox
+# MX Smoothhound - programmi avviati con la sessione Openbox
 
 xrdb -merge ~/.config/openbox/Xresources
 xsetroot -cursor_name left_ptr -solid '#22aa99'
-feh --no-fehbg --bg-fill ~/.local/share/backgrounds/lx-smoothhound.png &
+feh --no-fehbg --bg-fill ~/.local/share/backgrounds/mx-smoothhound.png &
 
 tint2 >/dev/null 2>&1 &
 dunst -conf ~/.config/openbox/dunstrc >/dev/null 2>&1 &

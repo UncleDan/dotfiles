@@ -1,4 +1,4 @@
-# LX Smoothhound - programmi avviati con la sessione LabWC
+# MX Smoothhound - programmi avviati con la sessione LabWC
 
 # --systemd solo dove systemd e' davvero in uso (MX esiste anche con sysVinit)
 if [ -d /run/systemd/system ]; then
@@ -11,7 +11,7 @@ fi >/dev/null 2>&1
 gsettings set org.gnome.desktop.interface icon-theme 'Haiku' >/dev/null 2>&1
 gsettings set org.gnome.desktop.interface cursor-theme 'capitaine-cursors-light' >/dev/null 2>&1
 
-swaybg -i ~/.local/share/backgrounds/lx-smoothhound.png -m fill -c 22aa99 >/dev/null 2>&1 &
+swaybg -i ~/.local/share/backgrounds/mx-smoothhound.png -m fill -c 22aa99 >/dev/null 2>&1 &
 waybar >/dev/null 2>&1 &
 mako >/dev/null 2>&1 &
 /usr/libexec/polkit-mate-authentication-agent-1 >/dev/null 2>&1 &

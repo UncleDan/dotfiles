@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- LX Smoothhound - Openbox (Xorg), gemello di LabWC-1920x1080 -->
+<!-- MX Smoothhound - Openbox (Xorg), gemello di LabWC-1920x1080 -->
 <openbox_config xmlns="http://openbox.org/3.4/rc">
   <resistance>
     <strength>20</strength>
@@ -24,7 +24,7 @@
   </placement>
 
   <theme>
-    <name>LX-Smoothhound</name>
+    <name>MX-Smoothhound</name>
     <titleLayout>LIMC</titleLayout>
     <keepBorder>yes</keepBorder>
     <animateIconify>no</animateIconify>

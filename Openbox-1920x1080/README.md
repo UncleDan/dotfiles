@@ -1,6 +1,6 @@
-# LX Smoothhound – Openbox 1920x1080
+# MX Smoothhound – Openbox 1920x1080
 
-Sessione **Xorg** per LX Smoothhound, basata su MX Linux 25 / Debian 13. È la gemella
+Sessione **Xorg** per MX Smoothhound, basata su MX Linux 25 / Debian 13. È la gemella
 di [LabWC-1920x1080](../LabWC-1920x1080): stessi colori, menu e scorciatoie.
 
 Derivata da [LabWC-1920x1200](../LabWC-1920x1200) di Riccardo Palombo (licenza MIT).
@@ -21,7 +21,7 @@ sh install.sh
 Poi esci e scegli **Openbox** nella schermata di accesso. I file già presenti e
 diversi vengono salvati come `NOME.bak-DATA`.
 
-### Per la ISO di LX Smoothhound
+### Per la ISO di MX Smoothhound
 
 Copia la configurazione in `/etc/skel`, i temi in `/usr/share/icons` e il font in
 `/usr/local/share/fonts`, così vale per tutti i nuovi utenti:
