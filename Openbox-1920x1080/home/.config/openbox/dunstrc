@@ -7,7 +7,7 @@
     frame_width = 2
     frame_color = "#281733"
     corner_radius = 0
-    font = Iosevka Charon Bold 12
+    font = Iosevka Bold 12
     alignment = center
     icon_position = off
 

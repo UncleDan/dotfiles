@@ -20,5 +20,6 @@ volumeicon-alsa
 x11-xserver-utils
 xdg-user-dirs
 xdg-utils
+xdotool
 xorg
 xterm

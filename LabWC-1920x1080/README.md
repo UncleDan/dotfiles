@@ -11,7 +11,7 @@ Derivata da [LabWC-1920x1200](../LabWC-1920x1200) di Riccardo Palombo (licenza M
 ## Installazione
 
 Serve l'intero repository: icone e cursore vengono presi da `LabWC-1920x1200`, il font da
-[`fonts/iosevka-charon`](../fonts/iosevka-charon).
+[`fonts/iosevka`](../fonts/iosevka).
 
 ```sh
 cd LabWC-1920x1080
@@ -46,16 +46,18 @@ entrambe, e la scelta tra Wayland e Xorg si fa a ogni accesso.
 
 
 L'elenco completo è in [packages.txt](packages.txt): sono tutti pacchetti di Debian 13.
-Il font è Iosevka Charon (Charon Mono nel terminale), da Google Fonts con licenza
-[OFL](../fonts/iosevka-charon/OFL.txt).
+Il font è [Iosevka](https://github.com/be5invis/Iosevka) 34.10.0 (Iosevka Term nel
+terminale), con licenza [OFL](../fonts/iosevka/LICENSE.md).
 
 ## Uso
 
-Il **clic destro sul desktop** apre il menu. *Applicazioni* viene riletto dai file
+Il pulsante **Start** a sinistra nella barra, `Alt+F1` o il **clic destro sul desktop**
+aprono il menu. *Applicazioni* viene riletto dai file
 `.desktop` a ogni apertura, quindi un programma appena installato compare subito.
 
 | Tasti | Azione |
 |---|---|
+| `Alt+F1` | Menu Start |
 | `Win+Spazio` | Cerca e avvia un'app |
 | `Win+Invio` | Terminale |
 | `Win+E` | File |
@@ -71,11 +73,11 @@ Il **clic destro sul desktop** apre il menu. *Applicazioni* viene riletto dai fi
 
 ## Differenze dall'originale 1920x1200
 
-- Aggiunti tray, volume, `Alt+Tab`, `Alt+F4` e `Win+E`.
+- Aggiunti menu Start, tray, volume, `Alt+Tab`, `Alt+F4` e `Win+E`.
 - Il focus segue il clic, non il mouse; *ingrandisci* massimizza davvero.
 - Niente sospensione automatica (su una live fermerebbe l'installazione): dopo 10
   minuti si spegne solo lo schermo. La luminosità non viene più forzata al 40%.
-- Iosevka Charon, incluso nel repository, al posto di Iosevka, che manca in Debian 13.
+- Iosevka è incluso nel repository, perché manca in Debian 13.
 - Icone limitate a Font Awesome 4.7, la versione di Debian 13.
 - Spegnimento e sospensione funzionano sia con systemd sia con sysVinit.
 - Tolte le parti personali (NordVPN, criptovalute, diario).

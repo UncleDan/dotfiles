@@ -28,12 +28,12 @@
     <titleLayout>LIMC</titleLayout>
     <keepBorder>yes</keepBorder>
     <animateIconify>no</animateIconify>
-    <font place="ActiveWindow"><name>Iosevka Charon</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
-    <font place="InactiveWindow"><name>Iosevka Charon</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
-    <font place="MenuHeader"><name>Iosevka Charon</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
-    <font place="MenuItem"><name>Iosevka Charon</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
-    <font place="ActiveOnScreenDisplay"><name>Iosevka Charon</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
-    <font place="InactiveOnScreenDisplay"><name>Iosevka Charon</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
+    <font place="ActiveWindow"><name>Iosevka</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
+    <font place="InactiveWindow"><name>Iosevka</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
+    <font place="MenuHeader"><name>Iosevka</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
+    <font place="MenuItem"><name>Iosevka</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
+    <font place="ActiveOnScreenDisplay"><name>Iosevka</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
+    <font place="InactiveOnScreenDisplay"><name>Iosevka</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
   </theme>
 
   <desktops>
@@ -58,6 +58,8 @@
     <keybind key="W-S-q"><action name="Close"/></keybind>
     <keybind key="W-f"><action name="ToggleFullscreen"/></keybind>
 
+    <!-- Menu Start, 36 pixel sopra il bordo (altezza della barra): lo usa anche il pulsante di tint2 -->
+    <keybind key="A-F1"><action name="ShowMenu"><menu>root-menu</menu><position><x>0</x><y>-36</y><monitor>primary</monitor></position></action></keybind>
     <keybind key="W-Return"><action name="Execute"><command>xterm</command></action></keybind>
     <keybind key="W-space"><action name="Execute"><command>~/.config/openbox/scripts/launcher.sh</command></action></keybind>
     <keybind key="W-e"><action name="Execute"><command>xdg-open ~</command></action></keybind>

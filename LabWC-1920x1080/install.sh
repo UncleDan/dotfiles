@@ -10,7 +10,7 @@ set -eu
 
 here=$(cd "$(dirname "$0")" && pwd)
 themes=$here/../LabWC-1920x1200
-fontsrc=$here/../fonts/iosevka-charon
+fontsrc=$here/../fonts/iosevka
 stamp=$(date +%Y%m%d-%H%M%S)
 skel=no
 packages=yes
@@ -31,7 +31,7 @@ if [ "$skel" = yes ]; then
     fi
     target=${DESTDIR:-}/etc/skel
     icons=${DESTDIR:-}/usr/share/icons
-    fonts=${DESTDIR:-}/usr/local/share/fonts/iosevka-charon
+    fonts=${DESTDIR:-}/usr/local/share/fonts/iosevka
 else
     if [ "$(id -u)" -eq 0 ]; then
         echo "Senza --skel va eseguito come utente normale, non come root." >&2
@@ -39,7 +39,7 @@ else
     fi
     target=$HOME
     icons=$HOME/.icons
-    fonts=$HOME/.local/share/fonts/iosevka-charon
+    fonts=$HOME/.local/share/fonts/iosevka
 fi
 
 if [ "$packages" = yes ]; then

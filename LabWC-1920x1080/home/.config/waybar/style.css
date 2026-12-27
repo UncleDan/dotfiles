@@ -1,5 +1,5 @@
 * {
-    font-family: "Iosevka Charon", FontAwesome;
+    font-family: "Iosevka", FontAwesome;
     font-size: 16px;
 }
 
@@ -9,12 +9,24 @@ window#waybar {
     color: #281733;
 }
 
-.modules-left { margin-left: 10px; }
 .modules-right { margin-right: 14px; }
 
 button {
     border: none;
     border-radius: 0;
+}
+
+/* Solo spazio orizzontale: l'altezza resta quella della barra */
+#custom-start {
+    padding: 0 14px;
+    background: #281733;
+    color: #ffcd1c;
+    font-weight: bold;
+}
+
+#custom-start:hover {
+    background: #ffcd1c;
+    color: #281733;
 }
 
 #taskbar button {

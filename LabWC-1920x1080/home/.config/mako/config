@@ -11,7 +11,7 @@ border-color=#281733
 border-radius=0
 icons=0
 default-timeout=3000
-font=Iosevka Charon Bold 12
+font=Iosevka Bold 12
 text-alignment=center
 
 [urgency=high]

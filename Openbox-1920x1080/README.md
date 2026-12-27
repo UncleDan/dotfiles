@@ -11,7 +11,7 @@ Derivata da [LabWC-1920x1200](../LabWC-1920x1200) di Riccardo Palombo (licenza M
 ## Installazione
 
 Serve l'intero repository: icone e cursore vengono presi da `LabWC-1920x1200`, il font da
-[`fonts/iosevka-charon`](../fonts/iosevka-charon).
+[`fonts/iosevka`](../fonts/iosevka).
 
 ```sh
 cd Openbox-1920x1080
@@ -48,16 +48,18 @@ entrambe, e la scelta tra Wayland e Xorg si fa a ogni accesso.
 
 
 L'elenco completo è in [packages.txt](packages.txt): sono tutti pacchetti di Debian 13.
-Il font è Iosevka Charon (Charon Mono nel terminale), da Google Fonts con licenza
-[OFL](../fonts/iosevka-charon/OFL.txt).
+Il font è [Iosevka](https://github.com/be5invis/Iosevka) 34.10.0 (Iosevka Term nel
+terminale), con licenza [OFL](../fonts/iosevka/LICENSE.md).
 
 ## Uso
 
-Il **clic destro sul desktop** apre il menu. *Applicazioni* viene riletto dai file
+Il pulsante **Start** a sinistra nella barra, `Alt+F1` o il **clic destro sul desktop**
+aprono il menu. *Applicazioni* viene riletto dai file
 `.desktop` a ogni apertura, quindi un programma appena installato compare subito.
 
 | Tasti | Azione |
 |---|---|
+| `Alt+F1` | Menu Start |
 | `Win+Spazio` | Cerca e avvia un'app |
 | `Win+Invio` | Terminale |
 | `Win+E` | File |

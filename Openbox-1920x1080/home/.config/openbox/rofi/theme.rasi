@@ -1,6 +1,6 @@
 /* Barra orizzontale in basso a sinistra, come tofi nella sessione LabWC */
 * {
-    font: "Iosevka Charon Bold 12";
+    font: "Iosevka Bold 12";
     background-color: transparent;
     text-color: #281733;
 }

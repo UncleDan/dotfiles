@@ -22,6 +22,7 @@ swayidle
 tofi
 waybar
 wlopm
+wtype
 xdg-user-dirs
 xdg-utils
 xwayland

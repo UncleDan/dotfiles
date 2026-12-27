@@ -6,11 +6,19 @@
     "spacing": 12,
     "reload_style_on_change": true,
 
-    "modules-left": ["wlr/taskbar"],
+    "modules-left": ["custom/start", "wlr/taskbar"],
     "modules-center": ["clock"],
     "modules-right": ["custom/nightlight", "bluetooth", "pulseaudio", "battery", "tray"],
 
     // Icone: Font Awesome 4.7, la versione di Debian 13
+    // Apre il menu di labwc con Alt+F1 (vedi rc.xml), al rilascio del
+    // pulsante: labwc chiuderebbe un menu aperto alla pressione
+    "custom/start": {
+        "format": "\uf17c  Start",
+        "on-click-release": "wtype -M alt -k F1 -m alt",
+        "tooltip": false
+    },
+
     "wlr/taskbar": {
         "format": "{name}",
         "on-click": "minimize-raise",
