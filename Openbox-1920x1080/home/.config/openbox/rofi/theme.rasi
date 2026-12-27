@@ -1,0 +1,32 @@
+/* Barra orizzontale in basso a sinistra, come tofi nella sessione LabWC */
+* {
+    font: "JetBrains Mono Bold 11";
+    background-color: transparent;
+    text-color: #281733;
+}
+window {
+    location: south west;
+    anchor: south west;
+    y-offset: -36px;
+    width: 59%;
+    border: 2px;
+    border-color: #281733;
+    background-color: #ffcd1c;
+}
+mainbox { children: [ horibox ]; }
+horibox {
+    orientation: horizontal;
+    padding: 7px 10px 7px 20px;
+    spacing: 10px;
+    children: [ prompt, entry, listview ];
+}
+prompt, entry { expand: false; }
+entry { width: 8em; }
+listview {
+    layout: horizontal;
+    lines: 100;
+    spacing: 20px;
+}
+element { children: [ element-text ]; }
+element-text { text-color: inherit; }
+element selected { text-color: #ff0000; }

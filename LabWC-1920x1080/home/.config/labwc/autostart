@@ -1,0 +1,23 @@
+# LX Smoothhound - programmi avviati con la sessione LabWC
+
+# --systemd solo dove systemd e' davvero in uso (MX esiste anche con sysVinit)
+if [ -d /run/systemd/system ]; then
+    dbus-update-activation-environment --systemd WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP
+else
+    dbus-update-activation-environment WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP
+fi >/dev/null 2>&1
+
+# Sotto Wayland le app GTK leggono icone e cursore da gsettings
+gsettings set org.gnome.desktop.interface icon-theme 'Haiku' >/dev/null 2>&1
+gsettings set org.gnome.desktop.interface cursor-theme 'capitaine-cursors-light' >/dev/null 2>&1
+
+swaybg -i ~/.local/share/backgrounds/lx-smoothhound.png -m fill -c 22aa99 >/dev/null 2>&1 &
+waybar >/dev/null 2>&1 &
+mako >/dev/null 2>&1 &
+/usr/libexec/polkit-mate-authentication-agent-1 >/dev/null 2>&1 &
+nm-applet --indicator >/dev/null 2>&1 &
+gammastep -O 6000 >/dev/null 2>&1 &
+
+# Spegne lo schermo dopo 10 minuti. Niente sospensione automatica: su una live
+# interromperebbe l'installazione.
+swayidle -w timeout 600 'wlopm --off "*"' resume 'wlopm --on "*"' >/dev/null 2>&1 &

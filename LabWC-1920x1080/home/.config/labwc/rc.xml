@@ -1,0 +1,168 @@
+<?xml version="1.0"?>
+<!--
+  LX Smoothhound - LabWC (Wayland)
+  Derivato da LabWC-1920x1200 di Riccardo Palombo (https://riccardo.im).
+  Usa solo opzioni disponibili in labwc 0.8.3, la versione di Debian 13.
+-->
+<labwc_config>
+  <core>
+    <decoration>server</decoration>
+    <gap>8</gap>
+    <adaptiveSync>no</adaptiveSync>
+    <allowTearing>no</allowTearing>
+    <autoEnableOutputs>yes</autoEnableOutputs>
+    <reuseOutputMode>no</reuseOutputMode>
+    <xwaylandPersistence>no</xwaylandPersistence>
+  </core>
+
+  <placement>
+    <policy>cascade</policy>
+    <cascadeOffset x="40" y="30"/>
+  </placement>
+
+  <theme>
+    <icon>Haiku</icon>
+    <fallbackAppIcon>labwc</fallbackAppIcon>
+    <titlebar>
+      <layout>:iconify,max,close</layout>
+      <showTitle>yes</showTitle>
+    </titlebar>
+    <cornerRadius>0</cornerRadius>
+    <keepBorder>yes</keepBorder>
+    <dropShadows>no</dropShadows>
+    <font place="ActiveWindow">
+      <name>JetBrains Mono</name>
+      <size>10</size>
+      <weight>bold</weight>
+    </font>
+    <font place="InactiveWindow">
+      <name>JetBrains Mono</name>
+      <size>10</size>
+      <weight>bold</weight>
+    </font>
+    <font place="MenuItem">
+      <name>JetBrains Mono</name>
+      <size>10</size>
+      <weight>bold</weight>
+    </font>
+    <font place="OnScreenDisplay">
+      <name>JetBrains Mono</name>
+      <size>10</size>
+      <weight>bold</weight>
+    </font>
+  </theme>
+
+  <windowSwitcher show="yes" preview="yes" outlines="yes" allWorkspaces="yes">
+    <fields>
+      <field content="trimmed_identifier" width="30%"/>
+      <field content="title" width="70%"/>
+    </fields>
+  </windowSwitcher>
+
+  <resistance>
+    <screenEdgeStrength>20</screenEdgeStrength>
+    <windowEdgeStrength>20</windowEdgeStrength>
+    <unSnapThreshold>20</unSnapThreshold>
+    <unMaximizeThreshold>150</unMaximizeThreshold>
+  </resistance>
+
+  <resize>
+    <popupShow>Always</popupShow>
+    <drawContents>no</drawContents>
+    <minimumArea>8</minimumArea>
+  </resize>
+
+  <!-- Focus con il clic. Per il focus che segue il mouse: followMouse yes -->
+  <focus>
+    <followMouse>no</followMouse>
+    <followMouseRequiresMovement>yes</followMouseRequiresMovement>
+    <raiseOnFocus>no</raiseOnFocus>
+  </focus>
+
+  <!-- Trascinando una finestra su un bordo si affianca, in alto si ingrandisce -->
+  <snapping>
+    <range>10</range>
+    <overlay enabled="yes">
+      <delay inner="500" outer="500"/>
+    </overlay>
+    <topMaximize>yes</topMaximize>
+    <notifyClient>always</notifyClient>
+  </snapping>
+
+  <desktops number="4" popupTime="1000"/>
+
+  <regions>
+    <region name="top-left" x="0%" y="0%" height="50%" width="50%"/>
+    <region name="top-right" x="50%" y="0%" height="50%" width="50%"/>
+    <region name="center" x="17%" y="17%" height="66%" width="66%"/>
+    <region name="bottom-left" x="0%" y="50%" height="50%" width="50%"/>
+    <region name="bottom-right" x="50%" y="50%" height="50%" width="50%"/>
+  </regions>
+
+  <!-- Modificatori: W = Win, A = Alt, C = Ctrl, S = Maiusc -->
+  <keyboard>
+    <numlock>on</numlock>
+    <layoutScope>global</layoutScope>
+    <repeatRate>25</repeatRate>
+    <repeatDelay>600</repeatDelay>
+
+    <keybind key="A-Tab"><action name="NextWindow"/></keybind>
+    <keybind key="A-S-Tab"><action name="PreviousWindow"/></keybind>
+    <keybind key="W-Tab"><action name="NextWindow"/></keybind>
+    <keybind key="A-F4"><action name="Close"/></keybind>
+    <keybind key="W-S-q"><action name="Close"/></keybind>
+    <keybind key="W-f"><action name="ToggleFullscreen"/></keybind>
+
+    <keybind key="W-Return"><action name="Execute" command="foot"/></keybind>
+    <keybind key="W-Space"><action name="Execute" command="tofi-drun"/></keybind>
+    <keybind key="W-e"><action name="Execute" command="xdg-open ~"/></keybind>
+    <keybind key="W-S-e"><action name="Execute" command="~/.config/labwc/scripts/power.sh"/></keybind>
+    <keybind key="W-C-r"><action name="Reconfigure"/></keybind>
+
+    <keybind key="W-Left"><action name="SnapToEdge" direction="left"/></keybind>
+    <keybind key="W-Right"><action name="SnapToEdge" direction="right"/></keybind>
+    <keybind key="W-Up"><action name="ToggleMaximize"/></keybind>
+    <keybind key="W-Down"><action name="Iconify"/></keybind>
+    <keybind key="W-S-Left"><action name="SnapToRegion" region="top-left"/></keybind>
+    <keybind key="W-S-Up"><action name="SnapToRegion" region="top-right"/></keybind>
+    <keybind key="W-S-Down"><action name="SnapToRegion" region="bottom-left"/></keybind>
+    <keybind key="W-S-Right"><action name="SnapToRegion" region="bottom-right"/></keybind>
+    <keybind key="W-S-c"><action name="SnapToRegion" region="center"/></keybind>
+
+    <keybind key="W-1"><action name="GoToDesktop" to="1"/></keybind>
+    <keybind key="W-2"><action name="GoToDesktop" to="2"/></keybind>
+    <keybind key="W-3"><action name="GoToDesktop" to="3"/></keybind>
+    <keybind key="W-4"><action name="GoToDesktop" to="4"/></keybind>
+    <keybind key="W-S-1"><action name="SendToDesktop" to="1" follow="yes"/></keybind>
+    <keybind key="W-S-2"><action name="SendToDesktop" to="2" follow="yes"/></keybind>
+    <keybind key="W-S-3"><action name="SendToDesktop" to="3" follow="yes"/></keybind>
+    <keybind key="W-S-4"><action name="SendToDesktop" to="4" follow="yes"/></keybind>
+    <keybind key="W-C-Left"><action name="GoToDesktop" to="left"/></keybind>
+    <keybind key="W-C-Right"><action name="GoToDesktop" to="right"/></keybind>
+
+    <keybind key="XF86AudioLowerVolume"><action name="Execute" command="pactl set-sink-volume @DEFAULT_SINK@ -5%"/></keybind>
+    <keybind key="XF86AudioRaiseVolume"><action name="Execute" command="pactl set-sink-volume @DEFAULT_SINK@ +5%"/></keybind>
+    <keybind key="XF86AudioMute"><action name="Execute" command="pactl set-sink-mute @DEFAULT_SINK@ toggle"/></keybind>
+    <keybind key="XF86MonBrightnessUp"><action name="Execute" command="brightnessctl set +10%"/></keybind>
+    <keybind key="XF86MonBrightnessDown"><action name="Execute" command="brightnessctl set 10%-"/></keybind>
+    <keybind key="Print"><action name="Execute" command="~/.config/labwc/scripts/screenshot.sh"/></keybind>
+  </keyboard>
+
+  <!-- I comandi standard del mouse, piu' il menu e i desktop sullo sfondo -->
+  <mouse>
+    <doubleClickTime>500</doubleClickTime>
+    <default/>
+    <context name="Root">
+      <mousebind button="Left" action="Press"/>
+      <mousebind button="Right" action="Press"><action name="ShowMenu" menu="root-menu"/></mousebind>
+      <mousebind direction="Up" action="Scroll"><action name="GoToDesktop" to="left" wrap="yes"/></mousebind>
+      <mousebind direction="Down" action="Scroll"><action name="GoToDesktop" to="right" wrap="yes"/></mousebind>
+    </context>
+  </mouse>
+
+  <libinput>
+    <device category="default">
+      <tap>yes</tap>
+    </device>
+  </libinput>
+</labwc_config>

@@ -1,0 +1,28 @@
+[global]
+    origin = top-right
+    offset = (8, 8)
+    width = 320
+    padding = 8
+    horizontal_padding = 8
+    frame_width = 2
+    frame_color = "#281733"
+    corner_radius = 0
+    font = JetBrains Mono Bold 10
+    alignment = center
+    icon_position = off
+
+[urgency_low]
+    background = "#ffcd1c"
+    foreground = "#281733"
+    timeout = 3
+
+[urgency_normal]
+    background = "#ffcd1c"
+    foreground = "#281733"
+    timeout = 3
+
+[urgency_critical]
+    background = "#ff0000"
+    foreground = "#000000"
+    frame_color = "#000000"
+    timeout = 8

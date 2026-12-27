@@ -1,0 +1,47 @@
+* {
+    font-family: "JetBrains Mono", FontAwesome;
+    font-size: 14px;
+}
+
+window#waybar {
+    background-color: #fffacd;
+    border: 2px solid #281733;
+    color: #281733;
+}
+
+.modules-left { margin-left: 10px; }
+.modules-right { margin-right: 14px; }
+
+button {
+    border: none;
+    border-radius: 0;
+}
+
+#taskbar button {
+    padding: 0 8px;
+    color: #281733;
+}
+
+#taskbar button:hover {
+    background: #ffcd1c;
+    box-shadow: none;
+}
+
+#taskbar button.active { background: #ffcd1c; }
+#taskbar button.minimized { color: #999999; }
+
+#clock { font-weight: bold; }
+
+#bluetooth.off,
+#bluetooth.disabled,
+#pulseaudio.muted { color: #999999; }
+
+#battery.critical:not(.charging) { color: red; }
+
+tooltip {
+    background-color: #281733;
+    border: 1px solid black;
+    border-radius: 0;
+}
+
+tooltip label { color: white; }

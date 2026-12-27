@@ -1,0 +1,35 @@
+! Stessi colori di foot nella sessione LabWC
+Xcursor.theme: capitaine-cursors-light
+Xcursor.size: 24
+
+XTerm*termName: xterm-256color
+XTerm*faceName: JetBrains Mono
+XTerm*faceSize: 11
+XTerm*geometry: 110x24
+XTerm*internalBorder: 8
+XTerm*saveLines: 5000
+XTerm*scrollBar: false
+XTerm*cursorUnderLine: true
+XTerm*cursorBlink: true
+XTerm*VT100.translations: #override \n\
+    Ctrl Shift <Key>C: copy-selection(CLIPBOARD) \n\
+    Ctrl Shift <Key>V: insert-selection(CLIPBOARD)
+
+XTerm*background: #3b224c
+XTerm*foreground: #a4a0e8
+XTerm*color0: #403e41
+XTerm*color1: #ff6188
+XTerm*color2: #a9dc76
+XTerm*color3: #ffd866
+XTerm*color4: #fc9867
+XTerm*color5: #ab9df2
+XTerm*color6: #78dce8
+XTerm*color7: #fcfcfa
+XTerm*color8: #727072
+XTerm*color9: #ff6188
+XTerm*color10: #a9dc76
+XTerm*color11: #ffd866
+XTerm*color12: #fc9867
+XTerm*color13: #ab9df2
+XTerm*color14: #78dce8
+XTerm*color15: #fcfcfa

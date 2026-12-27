@@ -1,0 +1,16 @@
+# LX Smoothhound - programmi avviati con la sessione Openbox
+
+xrdb -merge ~/.config/openbox/Xresources
+xsetroot -cursor_name left_ptr -solid '#22aa99'
+feh --no-fehbg --bg-fill ~/.local/share/backgrounds/lx-smoothhound.png &
+
+tint2 >/dev/null 2>&1 &
+dunst -conf ~/.config/openbox/dunstrc >/dev/null 2>&1 &
+/usr/libexec/polkit-mate-authentication-agent-1 >/dev/null 2>&1 &
+nm-applet >/dev/null 2>&1 &
+volumeicon >/dev/null 2>&1 &
+~/.config/openbox/scripts/nightlight.sh on >/dev/null 2>&1 &
+
+# Spegne lo schermo dopo 10 minuti, senza sospendere il computer
+xset s off
+xset dpms 600 600 600

@@ -1,0 +1,92 @@
+# LX Smoothhound - barra della sessione Openbox
+
+# Sfondo 1: pannello
+rounded = 0
+border_width = 2
+border_sides = T
+background_color = #fffacd 100
+border_color = #281733 100
+
+# Sfondo 2: finestra attiva
+rounded = 0
+border_width = 0
+background_color = #ffcd1c 100
+border_color = #ffcd1c 100
+
+# Sfondo 3: suggerimenti
+rounded = 0
+border_width = 1
+background_color = #281733 100
+border_color = #000000 100
+
+# T finestre, E luce notturna, B batteria, S tray, C orologio
+panel_items = TEBSC
+panel_size = 100% 36
+panel_margin = 0 0
+panel_padding = 8 0 8
+panel_background_id = 1
+panel_position = bottom center horizontal
+panel_layer = normal
+panel_monitor = primary
+strut_policy = follow_size
+wm_menu = 1
+
+taskbar_mode = single_desktop
+taskbar_padding = 0 2 4
+taskbar_background_id = 0
+taskbar_active_background_id = 0
+
+task_icon = 1
+task_text = 1
+task_centered = 0
+task_tooltip = 1
+task_maximum_size = 180 32
+task_padding = 8 2 6
+task_font = JetBrains Mono Bold 10
+task_font_color = #281733 100
+task_iconified_font_color = #999999 100
+task_background_id = 0
+task_active_background_id = 2
+task_iconified_background_id = 0
+mouse_left = toggle_iconify
+mouse_middle = close
+mouse_right = none
+mouse_scroll_up = none
+mouse_scroll_down = none
+
+execp = new
+execp_command = ~/.config/openbox/scripts/nightlight.sh
+execp_interval = 5
+execp_font = FontAwesome 12
+execp_font_color = #281733 100
+execp_background_id = 0
+execp_padding = 4 0
+execp_tooltip = Luce notturna
+execp_lclick_command = ~/.config/openbox/scripts/nightlight.sh toggle
+
+battery_hide = never
+battery_low_status = 15
+battery_low_cmd = notify-send -u critical "Batteria quasi scarica"
+bat1_font = JetBrains Mono Bold 9
+battery_font_color = #281733 100
+battery_padding = 4 0
+battery_background_id = 0
+
+systray_padding = 4 0 8
+systray_background_id = 0
+systray_sort = right2left
+systray_icon_size = 18
+
+time1_format = %a %d %b, %H:%M
+time1_font = JetBrains Mono Bold 10
+clock_font_color = #281733 100
+clock_padding = 8 0
+clock_background_id = 0
+clock_tooltip = %A %d %B %Y
+
+tooltip_show_timeout = 0.5
+tooltip_hide_timeout = 0.1
+tooltip_padding = 6 4
+tooltip_background_id = 3
+tooltip_font_color = #ffffff 100
+tooltip_font = JetBrains Mono 9

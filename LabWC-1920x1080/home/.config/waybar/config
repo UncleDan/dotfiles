@@ -1,0 +1,75 @@
+{
+    "layer": "bottom",
+    "position": "bottom",
+    "height": 36,
+    "margin": "0 8 8 8",
+    "spacing": 12,
+    "reload_style_on_change": true,
+
+    "modules-left": ["wlr/taskbar"],
+    "modules-center": ["clock"],
+    "modules-right": ["custom/nightlight", "bluetooth", "pulseaudio", "battery", "tray"],
+
+    // Icone: Font Awesome 4.7, la versione di Debian 13
+    "wlr/taskbar": {
+        "format": "{name}",
+        "on-click": "minimize-raise",
+        "on-click-middle": "close",
+        "tooltip-format": "{title}",
+        "rewrite": {
+            "Firefox.*": "\uf269",
+            "Foot": "\uf120",
+            "Thunar.*": "\uf07c",
+            "File Manager PCManFM": "\uf07c",
+            "Nemo": "\uf07c",
+            "Files": "\uf07c",
+            "PulseAudio Volume Control": "\uf028",
+            "Volume Control": "\uf028",
+            "mpv Media Player": "\uf03d",
+            "GNU Image Manipulation Program": "\uf1fc",
+            "Telegram.*": "\uf2c6"
+        }
+    },
+
+    "clock": {
+        "format": "<span text-transform='uppercase'>{:%a %d %b, %H:%M}</span>",
+        "tooltip-format": "<tt>{calendar}</tt>"
+    },
+
+    "custom/nightlight": {
+        "format": "{}",
+        "exec": "~/.config/labwc/scripts/nightlight.sh",
+        "on-click": "~/.config/labwc/scripts/nightlight.sh toggle",
+        "interval": 5,
+        "tooltip": false
+    },
+
+    "bluetooth": {
+        "format": "\uf294",
+        "format-no-controller": "",
+        "tooltip-format-connected": "{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}",
+        "on-click": "blueman-manager"
+    },
+
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": "\uf026",
+        "format-icons": {"default": ["\uf027", "\uf028"]},
+        "on-click": "pavucontrol",
+        "on-click-right": "pactl set-sink-mute @DEFAULT_SINK@ toggle"
+    },
+
+    "battery": {
+        "states": {"critical": 15},
+        "format": "{icon}",
+        "format-charging": "\uf0e7 {icon}",
+        "format-icons": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"],
+        "tooltip-format": "{capacity}% - {timeTo}"
+    },
+
+    "tray": {
+        "icon-size": 18,
+        "spacing": 8
+    }
+}

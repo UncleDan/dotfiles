@@ -1,0 +1,52 @@
+! LX Smoothhound - gli stessi colori del tema LabWC
+border.width: 2
+padding.width: 6
+padding.height: 4
+window.client.padding.width: 0
+window.client.padding.height: 0
+window.handle.width: 0
+
+window.active.border.color: #281733
+window.inactive.border.color: #281733
+window.active.title.separator.color: #281733
+window.inactive.title.separator.color: #281733
+window.active.client.color: #281733
+window.inactive.client.color: #281733
+
+window.active.title.bg: Flat Solid
+window.active.title.bg.color: #281733
+window.inactive.title.bg: Flat Solid
+window.inactive.title.bg.color: #fffacd
+window.active.label.bg: Parentrelative
+window.inactive.label.bg: Parentrelative
+window.active.label.text.color: #ffcd1c
+window.inactive.label.text.color: #333333
+window.label.text.justify: left
+
+window.active.button.*.bg: Parentrelative
+window.inactive.button.*.bg: Parentrelative
+window.active.button.*.image.color: #ffffff
+window.inactive.button.*.image.color: #333333
+window.active.button.hover.image.color: #ffcd1c
+
+menu.border.width: 2
+menu.border.color: #281733
+menu.separator.color: #281733
+menu.items.bg: Flat Solid
+menu.items.bg.color: #ffcd1c
+menu.items.text.color: #000000
+menu.items.disabled.text.color: #888888
+menu.items.active.bg: Flat Solid
+menu.items.active.bg.color: #0000ff
+menu.items.active.text.color: #fffacd
+menu.title.bg: Flat Solid
+menu.title.bg.color: #281733
+menu.title.text.color: #ffcd1c
+menu.title.text.justify: left
+
+osd.border.width: 2
+osd.border.color: #000000
+osd.bg: Flat Solid
+osd.bg.color: #fffacd
+osd.label.bg: Parentrelative
+osd.label.text.color: #000000

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- "Applicazioni" viene riletto dai file .desktop a ogni apertura -->
+<openbox_menu xmlns="http://openbox.org/3.4/menu">
+  <menu id="root-menu" label="LX Smoothhound">
+    <menu id="apps" label="Applicazioni" execute='python3 ~/.config/openbox/scripts/appmenu.py --terminal "xterm -e"'/>
+    <separator/>
+    <item label="Terminale"><action name="Execute"><command>xterm</command></action></item>
+    <item label="File"><action name="Execute"><command>xdg-open ~</command></action></item>
+    <item label="Browser"><action name="Execute"><command>x-www-browser</command></action></item>
+    <item label="Cerca e avvia"><action name="Execute"><command>~/.config/openbox/scripts/launcher.sh</command></action></item>
+    <separator/>
+    <menu id="session" label="Sessione">
+      <item label="Ricarica configurazione"><action name="Reconfigure"/></item>
+      <item label="Esci"><action name="Exit"><prompt>no</prompt></action></item>
+      <item label="Sospendi"><action name="Execute"><command>~/.config/openbox/scripts/power.sh suspend</command></action></item>
+      <item label="Riavvia"><action name="Execute"><command>~/.config/openbox/scripts/power.sh reboot</command></action></item>
+      <item label="Spegni"><action name="Execute"><command>~/.config/openbox/scripts/power.sh poweroff</command></action></item>
+    </menu>
+  </menu>
+</openbox_menu>
