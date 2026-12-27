@@ -1,7 +1,7 @@
 blueman
 brightnessctl
+fontconfig
 fonts-font-awesome
-fonts-jetbrains-mono
 foot
 gammastep
 grim

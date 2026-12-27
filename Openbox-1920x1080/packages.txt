@@ -1,8 +1,8 @@
 brightnessctl
 dunst
 feh
+fontconfig
 fonts-font-awesome
-fonts-jetbrains-mono
 gammastep
 libnotify-bin
 mate-polkit

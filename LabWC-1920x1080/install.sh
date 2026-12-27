@@ -10,6 +10,7 @@ set -eu
 
 here=$(cd "$(dirname "$0")" && pwd)
 themes=$here/../LabWC-1920x1200
+fontsrc=$here/../fonts/iosevka-charon
 stamp=$(date +%Y%m%d-%H%M%S)
 skel=no
 packages=yes
@@ -30,6 +31,7 @@ if [ "$skel" = yes ]; then
     fi
     target=${DESTDIR:-}/etc/skel
     icons=${DESTDIR:-}/usr/share/icons
+    fonts=${DESTDIR:-}/usr/local/share/fonts/iosevka-charon
 else
     if [ "$(id -u)" -eq 0 ]; then
         echo "Senza --skel va eseguito come utente normale, non come root." >&2
@@ -37,6 +39,7 @@ else
     fi
     target=$HOME
     icons=$HOME/.icons
+    fonts=$HOME/.local/share/fonts/iosevka-charon
 fi
 
 if [ "$packages" = yes ]; then
@@ -74,5 +77,19 @@ for item in Haiku:Haiku-1.2.tar.gz capitaine-cursors-light:capitaine-cursors-lig
         echo "Manca $archive: tema $name non installato." >&2
     fi
 done
+
+if [ -d "$fontsrc" ]; then
+    mkdir -p "$fonts"
+    for file in "$fontsrc"/*; do
+        cp "$file" "$fonts/"
+        chmod 644 "$fonts/${file##*/}"
+    done
+    # In un'altra radice la cache la rigenera il sistema di destinazione
+    if [ -z "${DESTDIR:-}" ] && command -v fc-cache >/dev/null; then
+        fc-cache -f "$fonts"
+    fi
+else
+    echo "Manca $fontsrc: font non installato." >&2
+fi
 
 echo "Fatto: configurazione copiata in $target"

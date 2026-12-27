@@ -10,7 +10,8 @@ Derivata da [LabWC-1920x1200](../LabWC-1920x1200) di Riccardo Palombo (licenza M
 
 ## Installazione
 
-Serve l'intero repository, perché icone e cursore vengono presi da `LabWC-1920x1200`.
+Serve l'intero repository: icone e cursore vengono presi da `LabWC-1920x1200`, il font da
+[`fonts/iosevka-charon`](../fonts/iosevka-charon).
 
 ```sh
 cd LabWC-1920x1080
@@ -22,8 +23,8 @@ diversi vengono salvati come `NOME.bak-DATA`.
 
 ### Per la ISO di LX Smoothhound
 
-Copia la configurazione in `/etc/skel` e i temi in `/usr/share/icons`, così vale per
-tutti i nuovi utenti:
+Copia la configurazione in `/etc/skel`, i temi in `/usr/share/icons` e il font in
+`/usr/local/share/fonts`, così vale per tutti i nuovi utenti:
 
 ```sh
 sudo sh install.sh --skel
@@ -45,6 +46,8 @@ entrambe, e la scelta tra Wayland e Xorg si fa a ogni accesso.
 
 
 L'elenco completo è in [packages.txt](packages.txt): sono tutti pacchetti di Debian 13.
+Il font è Iosevka Charon (Charon Mono nel terminale), da Google Fonts con licenza
+[OFL](../fonts/iosevka-charon/OFL.txt).
 
 ## Uso
 
@@ -72,8 +75,8 @@ Il **clic destro sul desktop** apre il menu. *Applicazioni* viene riletto dai fi
 - Il focus segue il clic, non il mouse; *ingrandisci* massimizza davvero.
 - Niente sospensione automatica (su una live fermerebbe l'installazione): dopo 10
   minuti si spegne solo lo schermo. La luminosità non viene più forzata al 40%.
-- JetBrains Mono al posto di Iosevka e icone limitate a Font Awesome 4.7, perché sono
-  quelli disponibili in Debian 13.
+- Iosevka Charon, incluso nel repository, al posto di Iosevka, che manca in Debian 13.
+- Icone limitate a Font Awesome 4.7, la versione di Debian 13.
 - Spegnimento e sospensione funzionano sia con systemd sia con sysVinit.
 - Tolte le parti personali (NordVPN, criptovalute, diario).
 

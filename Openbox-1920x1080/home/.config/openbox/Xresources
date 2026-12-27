@@ -3,8 +3,8 @@ Xcursor.theme: capitaine-cursors-light
 Xcursor.size: 24
 
 XTerm*termName: xterm-256color
-XTerm*faceName: JetBrains Mono
-XTerm*faceSize: 11
+XTerm*faceName: Iosevka Charon Mono
+XTerm*faceSize: 14
 XTerm*geometry: 110x24
 XTerm*internalBorder: 8
 XTerm*saveLines: 5000

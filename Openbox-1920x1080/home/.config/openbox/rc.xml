@@ -28,12 +28,12 @@
     <titleLayout>LIMC</titleLayout>
     <keepBorder>yes</keepBorder>
     <animateIconify>no</animateIconify>
-    <font place="ActiveWindow"><name>JetBrains Mono</name><size>10</size><weight>bold</weight><slant>normal</slant></font>
-    <font place="InactiveWindow"><name>JetBrains Mono</name><size>10</size><weight>bold</weight><slant>normal</slant></font>
-    <font place="MenuHeader"><name>JetBrains Mono</name><size>10</size><weight>bold</weight><slant>normal</slant></font>
-    <font place="MenuItem"><name>JetBrains Mono</name><size>10</size><weight>bold</weight><slant>normal</slant></font>
-    <font place="ActiveOnScreenDisplay"><name>JetBrains Mono</name><size>10</size><weight>bold</weight><slant>normal</slant></font>
-    <font place="InactiveOnScreenDisplay"><name>JetBrains Mono</name><size>10</size><weight>bold</weight><slant>normal</slant></font>
+    <font place="ActiveWindow"><name>Iosevka Charon</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
+    <font place="InactiveWindow"><name>Iosevka Charon</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
+    <font place="MenuHeader"><name>Iosevka Charon</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
+    <font place="MenuItem"><name>Iosevka Charon</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
+    <font place="ActiveOnScreenDisplay"><name>Iosevka Charon</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
+    <font place="InactiveOnScreenDisplay"><name>Iosevka Charon</name><size>11</size><weight>bold</weight><slant>normal</slant></font>
   </theme>
 
   <desktops>

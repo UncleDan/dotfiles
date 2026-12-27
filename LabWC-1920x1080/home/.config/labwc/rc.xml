@@ -31,23 +31,23 @@
     <keepBorder>yes</keepBorder>
     <dropShadows>no</dropShadows>
     <font place="ActiveWindow">
-      <name>JetBrains Mono</name>
-      <size>10</size>
+      <name>Iosevka Charon</name>
+      <size>11</size>
       <weight>bold</weight>
     </font>
     <font place="InactiveWindow">
-      <name>JetBrains Mono</name>
-      <size>10</size>
+      <name>Iosevka Charon</name>
+      <size>11</size>
       <weight>bold</weight>
     </font>
     <font place="MenuItem">
-      <name>JetBrains Mono</name>
-      <size>10</size>
+      <name>Iosevka Charon</name>
+      <size>11</size>
       <weight>bold</weight>
     </font>
     <font place="OnScreenDisplay">
-      <name>JetBrains Mono</name>
-      <size>10</size>
+      <name>Iosevka Charon</name>
+      <size>11</size>
       <weight>bold</weight>
     </font>
   </theme>

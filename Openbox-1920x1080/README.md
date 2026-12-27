@@ -10,7 +10,8 @@ Derivata da [LabWC-1920x1200](../LabWC-1920x1200) di Riccardo Palombo (licenza M
 
 ## Installazione
 
-Serve l'intero repository, perché icone e cursore vengono presi da `LabWC-1920x1200`.
+Serve l'intero repository: icone e cursore vengono presi da `LabWC-1920x1200`, il font da
+[`fonts/iosevka-charon`](../fonts/iosevka-charon).
 
 ```sh
 cd Openbox-1920x1080
@@ -22,8 +23,8 @@ diversi vengono salvati come `NOME.bak-DATA`.
 
 ### Per la ISO di LX Smoothhound
 
-Copia la configurazione in `/etc/skel` e i temi in `/usr/share/icons`, così vale per
-tutti i nuovi utenti:
+Copia la configurazione in `/etc/skel`, i temi in `/usr/share/icons` e il font in
+`/usr/local/share/fonts`, così vale per tutti i nuovi utenti:
 
 ```sh
 sudo sh install.sh --skel
@@ -47,6 +48,8 @@ entrambe, e la scelta tra Wayland e Xorg si fa a ogni accesso.
 
 
 L'elenco completo è in [packages.txt](packages.txt): sono tutti pacchetti di Debian 13.
+Il font è Iosevka Charon (Charon Mono nel terminale), da Google Fonts con licenza
+[OFL](../fonts/iosevka-charon/OFL.txt).
 
 ## Uso
 
