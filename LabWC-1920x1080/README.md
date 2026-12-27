@@ -42,6 +42,7 @@ entrambe, e la scelta tra Wayland e Xorg si fa a ogni accesso.
 | Ricerca app | tofi |
 | Terminale | foot |
 | File | PCManFM |
+| Browser | Firefox ESR |
 | Notifiche | mako |
 | Luce notturna | gammastep |
 

@@ -6,14 +6,22 @@ terminale. Tutti i pacchetti indicati sono in Debian 13.
 
 ## Già incluso
 
-**PCManFM** è l'unica app aggiunta di serie, in entrambe le sessioni. Si apre dalla
-voce *File* del menu Start e con `Win+E`.
+Di serie ci sono solo le app senza cui una voce del menu Start non funzionerebbe:
+
+| Voce del menu | App | Pacchetto |
+|---|---|---|
+| File (anche `Win+E`) | PCManFM | `pcmanfm` |
+| Browser | Firefox ESR | `firefox-esr` |
+| Terminale | foot (LabWC), xterm (Openbox) | `foot`, `xterm` |
+| Cerca e avvia | tofi (LabWC), rofi (Openbox) | `tofi`, `rofi` |
+
+*Browser* apre il browser predefinito del sistema (`x-www-browser`): se ne installi
+un altro, lo scegli con `sudo update-alternatives --config x-www-browser`.
 
 ## Suggerite, da installare a parte
 
 | Uso | App | Pacchetto | Perché |
 |---|---|---|---|
-| Browser | Firefox ESR | `firefox-esr` | Completo e aggiornato; su questi PC non serve ripiegare su browser ridotti |
 | Email | Sylpheed | `sylpheed` | Client grafico leggero |
 | Video e musica | mpv | `mpv` | Essenziale, si comanda da tastiera |
 | Immagini | imv | `imv` | Visualizzatore minimale, per Wayland e per X11 |
@@ -21,11 +29,8 @@ voce *File* del menu Start e con `Win+E`.
 | Chiavette USB | udiskie | `udiskie` | Monta i dischi da solo; va avviato con la sessione |
 
 ```sh
-sudo apt install firefox-esr sylpheed mpv imv micro udiskie
+sudo apt install sylpheed mpv imv micro udiskie
 ```
-
-La voce *Browser* del menu apre il browser predefinito: senza un browser
-installato non fa nulla.
 
 ### Facoltative
 

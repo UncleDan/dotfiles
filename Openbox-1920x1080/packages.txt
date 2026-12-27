@@ -1,6 +1,7 @@
 brightnessctl
 dunst
 feh
+firefox-esr
 fontconfig
 fonts-font-awesome
 gammastep
