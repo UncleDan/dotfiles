@@ -1,12 +1,18 @@
-# MX Smoothhound – App consigliate
+# MX Smoothhound – App incluse e consigliate
 
-MX Smoothhound è pensato per PC **vecchi ma non vecchissimi**: abbastanza potenti
-per un browser moderno e per programmi grafici leggeri, senza dover ripiegare sul
-terminale. Tutti i pacchetti indicati sono in Debian 13.
+[MX Smoothhound](https://github.com/UncleDan/build-iso-mx/tree/smoothhound-25.4.1) è
+una versione minimale e non ufficiale di MX Linux 25.4.1, ancora in fase ALPHA, con due
+sessioni: LabWC (Wayland) e Openbox (Xorg). Il collegamento porta ai sorgenti con cui
+si costruisce la ISO
+([descrizione in inglese](https://github.com/UncleDan/build-iso-mx/blob/smoothhound-25.4.1/README-SMOOTHHOUND.md)).
 
-## Già incluso
+È pensato per PC **vecchi ma non vecchissimi**: abbastanza potenti per un browser
+moderno e per programmi grafici leggeri, senza dover ripiegare sul terminale. Tutti i
+pacchetti indicati sono in Debian 13, tranne VSCodium.
 
-Di serie ci sono solo le app senza cui una voce del menu Start non funzionerebbe:
+## Preinstallate
+
+### Voci del menu Start
 
 | Voce del menu | App | Pacchetto |
 |---|---|---|
@@ -18,27 +24,49 @@ Di serie ci sono solo le app senza cui una voce del menu Start non funzionerebbe
 *Browser* apre il browser predefinito del sistema (`x-www-browser`): se ne installi
 un altro, lo scegli con `sudo update-alternatives --config x-www-browser`.
 
-## Suggerite, da installare a parte
+### Altre app
 
-| Uso | App | Pacchetto | Perché |
+| Uso | App | Pacchetto | Come si apre |
 |---|---|---|---|
-| Email | Sylpheed | `sylpheed` | Client grafico leggero |
-| Video e musica | mpv | `mpv` | Essenziale, si comanda da tastiera |
-| Immagini | imv | `imv` | Visualizzatore minimale, per Wayland e per X11 |
-| Testo | micro | `micro` | Editor da terminale con le scorciatoie abituali (`Ctrl+S`, `Ctrl+C`, `Ctrl+V`) |
-| Chiavette USB | udiskie | `udiskie` | Monta i dischi da solo; va avviato con la sessione |
+| Email | Sylpheed | `sylpheed` | Applicazioni → Internet |
+| Video e musica | mpv | `mpv` | Applicazioni → Audio e video |
+| Immagini | imv | `imv` | Aprendo un'immagine da PCManFM |
+| Testo | micro | `micro` | Applicazioni → Sviluppo, o `micro` nel terminale |
+| Chiavette USB | udiskie | `udiskie` | Parte da solo con entrambe le sessioni |
+| Autonomia dei portatili | TLP | `tlp` | Lavora in background; sui PC fissi non serve |
+| Scrittura senza distrazioni | WordGrinder | `wordgrinder` | `wordgrinder` nel terminale |
+| Git | lazygit | `lazygit` | `lazygit` nel terminale |
+
+### Strumenti di MX
+
+Ci sono solo l'installer, MX Snapshot e MX Pulizie, in Applicazioni → Sistema.
+
+## Da installare a parte: VSCodium
+
+[VSCodium](https://vscodium.com/) è Code - OSS già compilato, senza marchio e
+telemetria di Microsoft. Non è preinstallato perché è pesante: circa 150 MB da
+scaricare e 630 MB sul disco. MX Smoothhound ha uno script che lo installa:
 
 ```sh
-sudo apt install sylpheed mpv imv micro udiskie
+install-vscodium
 ```
 
-### Facoltative
+Lo script (`/usr/local/bin/install-vscodium`) chiede la password, controlla lo spazio
+libero e la chiave del repository, aggiunge il repository del progetto e installa il
+pacchetto `codium`. Da lì in poi VSCodium si aggiorna con `apt` come il resto, e si
+trova in Applicazioni → Sviluppo.
 
-| App | Pacchetto | Quando serve |
-|---|---|---|
-| TLP | `tlp` | Solo sui portatili, per l'autonomia |
-| WordGrinder | `wordgrinder` | Per scrivere testi nel terminale, senza distrazioni |
-| lazygit | `lazygit` | Per chi usa Git |
+## Senza la ISO
+
+Chi usa solo le configurazioni di questo repository su un altro sistema Debian 13 può
+installare le stesse app così:
+
+```sh
+sudo apt install sylpheed mpv imv micro udiskie tlp wordgrinder lazygit
+```
+
+In questo caso udiskie va avviato con la sessione, aggiungendo
+`udiskie --smart-tray &` al file `autostart` di LabWC o di Openbox.
 
 ## Che cosa usa Riccardo Palombo
 
@@ -69,7 +97,7 @@ Che cosa se ne ricava:
 
 ## Differenze rispetto a Palombo
 
-- Le app da terminale sono facoltative, perché l'hardware previsto regge quelle grafiche.
+- Le app da terminale affiancano quelle grafiche, che l'hardware previsto regge.
 - Un solo gestore file, PCManFM: Nemo porta con sé più componenti di Cinnamon.
 - Helix, vim e neomutt sono esclusi perché richiedono più tempo per impararli.
 
